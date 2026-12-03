@@ -1,0 +1,4 @@
+video,width,height,fps,frames,seconds,foot_visibility_mean,low_visibility_samples_%,flagged_by_A_%,camera_max_shift_px_x,camera_max_shift_%width,raw_jump_frames,raw_arm_length_cv_%,flight_segments
+fencing_lunge_01,2160,3840,25.0000,460,18.4000,0.9420,0.8967,0.8967,1006.3954,46.5924,0,7.6323,0
+high_jump_01,1280,720,25.0000,200,8.0000,0.8597,2.1875,4.5312,28.1052,2.1957,67,10.9865,2
+weightlifting_snatch_01,1280,720,29.9700,629,20.9876,0.7728,19.3362,19.5946,3.8550,0.3012,53,21.8474,0

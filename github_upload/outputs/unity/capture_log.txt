@@ -1,0 +1,6 @@
+human_size_scale=5
+tpose hips,leftFoot,rightFoot,leftToe,rightToe = 4.107,0.4597,0.4597,0.0445,0.0445
+fencing_lunge_01 frames=460 camera=2.7437,5,10.0168
+high_jump_01 frames=200 camera=0.9929,5,12.3833
+weightlifting_snatch_01 frames=629 camera=2.9751,5,12.4605
+done

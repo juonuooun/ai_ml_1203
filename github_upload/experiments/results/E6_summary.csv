@@ -1,0 +1,6 @@
+video,category,samples,frames,max_step_cm
+high_jump_01,interpolated_but_still_fast,14,10,20.60
+high_jump_01,"not_detected(visible,within_tolerance)",26,12,22.03
+weightlifting_snatch_01,bad_run_too_long_or_at_end,2,2,20.16
+weightlifting_snatch_01,interpolated_but_still_fast,1,1,22.95
+weightlifting_snatch_01,"not_detected(visible,within_tolerance)",2,2,17.42

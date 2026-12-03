@@ -1,0 +1,7 @@
+video,method,lab_contact_height_err_cm,lab_contact_on_ground_%,lab_contact_slide_mm_per_frame,lab_air_off_ground_%,labelled_contact_samples,labelled_air_samples,uncertain_samples,both_feet_air_frames,both_air_mean_height_cm,both_air_max_height_cm
+fencing_lunge_01,raw,15.4414,10.9091,8.3768,100.0000,825,52,43,0,,
+fencing_lunge_01,provided,2.0859,59.7576,8.3768,100.0000,825,52,43,0,,
+fencing_lunge_01,enhanced,0.6851,85.2121,1.6503,100.0000,825,52,43,0,,
+high_jump_01,raw,7.5980,9.5541,34.8267,96.7742,157,186,57,81,42.3804,75.5297
+high_jump_01,provided,2.1529,63.0573,34.8267,19.3548,157,186,57,81,0.0000,0.0000
+high_jump_01,enhanced,2.2535,62.4204,9.5729,95.1613,157,186,57,81,76.7069,104.0944

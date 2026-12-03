@@ -1,0 +1,23 @@
+{
+  "fencing_lunge_01": {
+    "url": "https://www.pexels.com/video/a-fencer-doing-a-lunge-attack-6536654/",
+    "author": "Tima Miroshnichenko",
+    "license": "Pexels License",
+    "start": null,
+    "end": null
+  },
+  "weightlifting_snatch_01": {
+    "url": "https://www.pexels.com/video/a-man-exercising-6797133/",
+    "author": "Geancarlo Peruzzolo",
+    "license": "Pexels License",
+    "start": 15.0,
+    "end": 36.0
+  },
+  "high_jump_01": {
+    "url": "https://www.pexels.com/video/a-man-exercising-6156132/",
+    "author": "Markofit Production",
+    "license": "Pexels License",
+    "start": null,
+    "end": null
+  }
+}
